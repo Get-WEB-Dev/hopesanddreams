@@ -8,7 +8,6 @@ import WhyChooseUs from "./components/WhyChooseUs";
 import Programs from "./components/Programs";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import AnimatedSection from "./components/AnimatedSection";
 
 function App() {
   const [loading, setLoading] = useState(true);
